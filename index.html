@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jhon Kalep Chura Apaza – CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="cv-wrapper">
+
+    <!-- ===== SIDEBAR izquierda ===== -->
+    <aside class="sidebar">
+
+      <!-- Foto: pon tu imagen con el nombre "profile.jpg" en la misma carpeta -->
+      <div class="profile-photo">
+        <img src="profile.jpg" alt="Jhon Kalep Chura Apaza" />
+      </div>
+
+      <!-- SOBRE MÍ -->
+      <section class="sidebar-section">
+        <h3 class="sidebar-title">Sobre Mí</h3>
+        <p>
+          Estudiante de Diseño y Desarrollo de Software en TECSUP Lima,
+          con experiencia práctica en el desarrollo de sistemas de análisis
+          de incidentes ferroviarios. Apasionado por la tecnología,
+          el desarrollo backend y móvil, y en constante aprendizaje.
+        </p>
+      </section>
+
+      <!-- IDIOMAS -->
+      <section class="sidebar-section">
+        <h3 class="sidebar-title">Idiomas</h3>
+        <ul class="lang-list">
+          <!-- dot--light = punto blanco (idioma principal) -->
+          <!-- dot--dim   = punto gris  (idioma secundario) -->
+          <li><span class="dot dot--light"></span> Español — Nativo</li>
+          <li><span class="dot dot--dim"></span> Inglés — Básico</li>
+        </ul>
+      </section>
+
+      <!-- CONTACTO en sidebar (redes) -->
+      <section class="sidebar-section">
+        <h3 class="sidebar-title">Redes</h3>
+        <ul class="links-list">
+          <li>
+            <span class="link-label">Facebook:</span>
+            <a href="https://facebook.com/jhonchura" target="_blank">Jhon Chura</a>
+          </li>
+          <li>
+            <span class="link-label">WhatsApp:</span>
+            <a href="https://wa.me/51931834438" target="_blank">931 834 438</a>
+          </li>
+          <li>
+            <span class="link-label">Portfolio:</span>
+            <a href="pega-tu-url-aqui" target="_blank">pega tu url aquí</a>
+          </li>
+        </ul>
+      </section>
+
+    </aside>
+
+    <!-- ===== MAIN derecha ===== -->
+    <main class="main-content">
+
+      <!-- HEADER: nombre + cargo + contacto -->
+      <header class="cv-header">
+
+        <div class="name-block">
+          <!-- Nombre en 2 líneas para respetar el diseño original -->
+          <h1 class="cv-name">Jhon Kalep<br />Chura Apaza</h1>
+          <p class="cv-jobtitle">Estudiante · Diseño y Desarrollo de Software</p>
+        </div>
+
+        <!-- Datos de contacto con íconos -->
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Santa Anita, Lima — Perú</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>931 834 438</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>jhonkalepc@gmail.com</span>
+          </li>
+          <li>
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>931 834 438</span>
+          </li>
+        </ul>
+
+      </header>
+
+      <!-- ====== EXPERIENCIA LABORAL ====== -->
+      <section class="cv-section">
+        <h2 class="section-title">Experiencia Laboral</h2>
+
+        <!--
+          .entry = fila: meta | dot | body
+          Para agregar más: copia el bloque .entry completo
+        -->
+        <div class="entry">
+          <div class="entry-meta">
+            <strong>LÍNEA 1</strong>
+            <span>Lima</span>
+            <span>Ene 2026 – Mar 2026</span>
+          </div>
+          <div class="entry-dot"></div>
+          <div class="entry-body">
+            <h4>Desarrollador de Software</h4>
+            <p>
+              Desarrollo de un sistema completo de análisis de incidentes
+              en toda la línea ferroviaria de la Línea 1 de Lima.
+              Implementación de módulos de registro, seguimiento y reporte
+              de incidencias en tiempo real.
+            </p>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ====== EDUCACIÓN ====== -->
+      <section class="cv-section">
+        <h2 class="section-title">Educación</h2>
+
+        <div class="entry">
+          <div class="entry-meta">
+            <strong>TECSUP</strong>
+            <span>Lima</span>
+            <span>Mar 2024 – Dic 2026</span>
+          </div>
+          <div class="entry-dot"></div>
+          <div class="entry-body">
+            <h4>Diseño y Desarrollo de Software</h4>
+            <p>
+              Actualmente en 5to ciclo (50% de la carrera completado).
+              Formación en desarrollo backend, frontend, móvil y bases de datos.
+              Fecha estimada de titulación: finales de 2026.
+            </p>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ====== SKILLS ====== -->
+      <section class="cv-section">
+        <h2 class="section-title">Habilidades</h2>
+
+        <!--
+          Grid de 2 columnas.
+          width en % del .bar-fill = nivel de dominio.
+          Para agregar: copia un .skill y cambia nombre y width.
+        -->
+        <div class="skills-grid">
+
+          <div class="skill">
+            <p class="skill-name">Spring Boot</p>
+            <div class="bar"><div class="bar-fill" style="width:50%"></div></div>
+          </div>
+          <div class="skill">
+            <p class="skill-name">React</p>
+            <div class="bar"><div class="bar-fill" style="width:40%"></div></div>
+          </div>
+
+          <div class="skill">
+            <p class="skill-name">Kotlin</p>
+            <div class="bar"><div class="bar-fill" style="width:40%"></div></div>
+          </div>
+          <div class="skill">
+            <p class="skill-name">PostgreSQL</p>
+            <div class="bar"><div class="bar-fill" style="width:40%"></div></div>
+          </div>
+
+          <div class="skill">
+            <p class="skill-name">Excel</p>
+            <div class="bar"><div class="bar-fill" style="width:70%"></div></div>
+          </div>
+          <div class="skill">
+            <p class="skill-name">Inglés Técnico</p>
+            <div class="bar"><div class="bar-fill" style="width:30%"></div></div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+  </div><!-- /cv-wrapper -->
+</body>
+</html>

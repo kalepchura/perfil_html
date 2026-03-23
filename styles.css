@@ -1,0 +1,315 @@
+/* =====================================================
+   VARIABLES GLOBALES
+   Cambia aquí colores y fuentes para todo el CV
+   ===================================================== */
+:root {
+  --sidebar-bg:    #2c2c2c;
+  --sidebar-text:  #c8c8c8;
+  --sidebar-title: #ffffff;
+  --main-bg:       #ffffff;
+  --text-dark:     #1a1a1a;
+  --text-muted:    #888888;
+  --bar-bg:        #e0e0e0;   /* fondo gris de barra */
+  --bar-fill:      #1a1a1a;   /* relleno negro de barra */
+  --sidebar-width: 240px;
+  --font-title:    'Oswald', sans-serif;
+  --font-body:     'Lato', sans-serif;
+}
+
+/* Reset: quita márgenes por defecto del navegador */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 13px;
+  background: #d4d4d4;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 16px;
+}
+
+/* Contenedor principal: flex row = sidebar + main en fila */
+.cv-wrapper {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  max-width: 900px;
+  min-height: 1100px;
+  box-shadow: 0 6px 40px rgba(0,0,0,0.22);
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: var(--sidebar-width);
+  flex-shrink: 0;
+  background: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  padding: 0 22px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Foto circular */
+.profile-photo {
+  display: flex;
+  justify-content: center;
+  padding-top: 28px;
+  padding-bottom: 4px;
+}
+.profile-photo img {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;       /* círculo perfecto */
+  object-fit: cover;        /* recorta sin deformar */
+  border: 4px solid #444;
+  display: block;
+}
+
+/* Título de sección en sidebar */
+.sidebar-title {
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--sidebar-title);
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #444;
+}
+
+/* Texto del sidebar */
+.sidebar-section p {
+  font-size: 12px;
+  line-height: 1.75;
+  color: var(--sidebar-text);
+}
+
+/* Lista de links */
+.links-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.links-list li { display: flex; flex-direction: column; }
+.link-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--sidebar-title);
+}
+.links-list a {
+  color: var(--sidebar-text);
+  text-decoration: none;
+  font-size: 12px;
+}
+.links-list a:hover { color: #fff; }
+
+/* Puntos de idioma */
+.lang-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;   /* uno debajo del otro para que quepa el texto */
+  gap: 8px;
+}
+.lang-list li {
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Punto genérico */
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.dot--light { background: #ffffff; }
+.dot--dim   { background: #666666; }
+
+/* ===== MAIN ===== */
+.main-content {
+  flex: 1;                  /* ocupa el espacio restante */
+  background: var(--main-bg);
+  padding: 0 36px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* HEADER: nombre (izq) + contacto (der) en fila */
+.cv-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 28px 0 20px;
+  border-bottom: 2.5px solid var(--text-dark);
+}
+
+/* Nombre grande en 2 líneas */
+.cv-name {
+  font-family: var(--font-title);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-dark);
+}
+
+/* Subtítulo debajo del nombre */
+.cv-jobtitle {
+  margin-top: 6px;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* Lista de contacto con íconos */
+.contact-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  padding-top: 4px;
+}
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.contact-list i {
+  color: var(--text-dark);
+  font-size: 13px;
+  width: 14px;
+  text-align: center;
+}
+
+/* Título de sección principal */
+.section-title {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--text-dark);
+  padding-bottom: 7px;
+  border-bottom: 2px solid var(--text-dark);
+  margin-bottom: 16px;
+}
+
+/* ===== ENTRY (experiencia / educación) =====
+   Fila de 3: meta | dot | body
+*/
+.entry {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding-bottom: 14px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid #ebebeb;
+}
+.entry:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Columna izquierda: empresa / ciudad / fecha */
+.entry-meta {
+  width: 130px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.entry-meta strong {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.entry-meta span {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+/* Punto negro separador */
+.entry-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--text-dark);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* Columna derecha: cargo + descripción */
+.entry-body { flex: 1; }
+.entry-body h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+.entry-body p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+/* ===== SKILLS =====
+   Grid de 2 columnas. Barra fondo gris + relleno negro.
+   El width (%) se pone inline en el HTML de cada .bar-fill
+*/
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 40px;
+}
+.skill-name {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-dark);
+  margin-bottom: 5px;
+}
+.bar {
+  width: 100%;
+  height: 5px;
+  background: var(--bar-bg);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  background: var(--bar-fill);
+  border-radius: 2px;
+  transition: width 0.6s ease;
+}
+
+/* ===== RESPONSIVE móvil < 680px ===== */
+@media (max-width: 680px) {
+  body { padding: 0; }
+  .cv-wrapper { flex-direction: column; }
+  .sidebar { width: 100%; }
+  .cv-header { flex-direction: column; gap: 16px; }
+  .contact-list { align-items: flex-start; }
+  .skills-grid { grid-template-columns: 1fr; }
+}
